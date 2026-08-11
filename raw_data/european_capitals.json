@@ -1,0 +1,1397 @@
+[
+    {
+        "city": "Tirana",
+        "country": "Albania",
+        "data": {
+            "latitude": 41.3,
+            "longitude": 19.8,
+            "generationtime_ms": 0.3402233123779297,
+            "utc_offset_seconds": 7200,
+            "timezone": "Europe/Tirane",
+            "timezone_abbreviation": "GMT+2",
+            "elevation": 110.0,
+            "current_units": {
+                "time": "iso8601",
+                "interval": "seconds",
+                "pm2_5": "μg/m³",
+                "pm10": "μg/m³",
+                "carbon_monoxide": "μg/m³",
+                "nitrogen_dioxide": "μg/m³",
+                "ozone": "μg/m³"
+            },
+            "current": {
+                "time": "2026-08-09T18:00",
+                "interval": 3600,
+                "pm2_5": 13.1,
+                "pm10": 16.7,
+                "carbon_monoxide": 180.0,
+                "nitrogen_dioxide": 2.7,
+                "ozone": 119.0
+            }
+        }
+    },
+    {
+        "city": "Andorra la Vella",
+        "country": "Andorra",
+        "data": {
+            "latitude": 42.5,
+            "longitude": 1.5,
+            "generationtime_ms": 0.6529092788696289,
+            "utc_offset_seconds": 7200,
+            "timezone": "Europe/Andorra",
+            "timezone_abbreviation": "GMT+2",
+            "elevation": 1025.0,
+            "current_units": {
+                "time": "iso8601",
+                "interval": "seconds",
+                "pm2_5": "μg/m³",
+                "pm10": "μg/m³",
+                "carbon_monoxide": "μg/m³",
+                "nitrogen_dioxide": "μg/m³",
+                "ozone": "μg/m³"
+            },
+            "current": {
+                "time": "2026-08-09T18:00",
+                "interval": 3600,
+                "pm2_5": 5.0,
+                "pm10": 7.9,
+                "carbon_monoxide": 95.0,
+                "nitrogen_dioxide": 0.2,
+                "ozone": 70.0
+            }
+        }
+    },
+    {
+        "city": "Vienna",
+        "country": "Austria",
+        "data": {
+            "latitude": 48.2,
+            "longitude": 16.400002,
+            "generationtime_ms": 0.1837015151977539,
+            "utc_offset_seconds": 7200,
+            "timezone": "Europe/Vienna",
+            "timezone_abbreviation": "GMT+2",
+            "elevation": 179.0,
+            "current_units": {
+                "time": "iso8601",
+                "interval": "seconds",
+                "pm2_5": "μg/m³",
+                "pm10": "μg/m³",
+                "carbon_monoxide": "μg/m³",
+                "nitrogen_dioxide": "μg/m³",
+                "ozone": "μg/m³"
+            },
+            "current": {
+                "time": "2026-08-09T18:00",
+                "interval": 3600,
+                "pm2_5": 6.3,
+                "pm10": 10.3,
+                "carbon_monoxide": 142.0,
+                "nitrogen_dioxide": 3.1,
+                "ozone": 112.0
+            }
+        }
+    },
+    {
+        "city": "Minsk",
+        "country": "Belarus",
+        "data": {
+            "latitude": 53.9,
+            "longitude": 27.600002,
+            "generationtime_ms": 0.22077560424804688,
+            "utc_offset_seconds": 10800,
+            "timezone": "Europe/Minsk",
+            "timezone_abbreviation": "GMT+3",
+            "elevation": 212.0,
+            "current_units": {
+                "time": "iso8601",
+                "interval": "seconds",
+                "pm2_5": "μg/m³",
+                "pm10": "μg/m³",
+                "carbon_monoxide": "μg/m³",
+                "nitrogen_dioxide": "μg/m³",
+                "ozone": "μg/m³"
+            },
+            "current": {
+                "time": "2026-08-09T19:00",
+                "interval": 3600,
+                "pm2_5": 4.4,
+                "pm10": 8.0,
+                "carbon_monoxide": 145.0,
+                "nitrogen_dioxide": 4.2,
+                "ozone": 74.0
+            }
+        }
+    },
+    {
+        "city": "Brussels",
+        "country": "Belgium",
+        "data": {
+            "latitude": 50.9,
+            "longitude": 4.3999996,
+            "generationtime_ms": 0.13566017150878906,
+            "utc_offset_seconds": 7200,
+            "timezone": "Europe/Brussels",
+            "timezone_abbreviation": "GMT+2",
+            "elevation": 26.0,
+            "current_units": {
+                "time": "iso8601",
+                "interval": "seconds",
+                "pm2_5": "μg/m³",
+                "pm10": "μg/m³",
+                "carbon_monoxide": "μg/m³",
+                "nitrogen_dioxide": "μg/m³",
+                "ozone": "μg/m³"
+            },
+            "current": {
+                "time": "2026-08-09T18:00",
+                "interval": 3600,
+                "pm2_5": 8.3,
+                "pm10": 17.5,
+                "carbon_monoxide": 152.0,
+                "nitrogen_dioxide": 3.4,
+                "ozone": 112.0
+            }
+        }
+    },
+    {
+        "city": "Sarajevo",
+        "country": "Bosnia and Herzegovina",
+        "data": {
+            "latitude": 43.9,
+            "longitude": 18.400002,
+            "generationtime_ms": 0.22804737091064453,
+            "utc_offset_seconds": 7200,
+            "timezone": "Europe/Sarajevo",
+            "timezone_abbreviation": "GMT+2",
+            "elevation": 543.0,
+            "current_units": {
+                "time": "iso8601",
+                "interval": "seconds",
+                "pm2_5": "μg/m³",
+                "pm10": "μg/m³",
+                "carbon_monoxide": "μg/m³",
+                "nitrogen_dioxide": "μg/m³",
+                "ozone": "μg/m³"
+            },
+            "current": {
+                "time": "2026-08-09T18:00",
+                "interval": 3600,
+                "pm2_5": 10.0,
+                "pm10": 12.2,
+                "carbon_monoxide": 135.0,
+                "nitrogen_dioxide": 0.9,
+                "ozone": 90.0
+            }
+        }
+    },
+    {
+        "city": "Sofia",
+        "country": "Bulgaria",
+        "data": {
+            "latitude": 42.7,
+            "longitude": 23.3,
+            "generationtime_ms": 0.16427040100097656,
+            "utc_offset_seconds": 10800,
+            "timezone": "Europe/Sofia",
+            "timezone_abbreviation": "GMT+3",
+            "elevation": 548.0,
+            "current_units": {
+                "time": "iso8601",
+                "interval": "seconds",
+                "pm2_5": "μg/m³",
+                "pm10": "μg/m³",
+                "carbon_monoxide": "μg/m³",
+                "nitrogen_dioxide": "μg/m³",
+                "ozone": "μg/m³"
+            },
+            "current": {
+                "time": "2026-08-09T19:00",
+                "interval": 3600,
+                "pm2_5": 7.4,
+                "pm10": 8.9,
+                "carbon_monoxide": 158.0,
+                "nitrogen_dioxide": 2.4,
+                "ozone": 88.0
+            }
+        }
+    },
+    {
+        "city": "Zagreb",
+        "country": "Croatia",
+        "data": {
+            "latitude": 45.8,
+            "longitude": 16.0,
+            "generationtime_ms": 0.2574920654296875,
+            "utc_offset_seconds": 7200,
+            "timezone": "Europe/Zagreb",
+            "timezone_abbreviation": "GMT+2",
+            "elevation": 142.0,
+            "current_units": {
+                "time": "iso8601",
+                "interval": "seconds",
+                "pm2_5": "μg/m³",
+                "pm10": "μg/m³",
+                "carbon_monoxide": "μg/m³",
+                "nitrogen_dioxide": "μg/m³",
+                "ozone": "μg/m³"
+            },
+            "current": {
+                "time": "2026-08-09T18:00",
+                "interval": 3600,
+                "pm2_5": 7.1,
+                "pm10": 10.8,
+                "carbon_monoxide": 142.0,
+                "nitrogen_dioxide": 2.2,
+                "ozone": 113.0
+            }
+        }
+    },
+    {
+        "city": "Nicosia",
+        "country": "Cyprus",
+        "data": {
+            "latitude": 35.2,
+            "longitude": 33.4,
+            "generationtime_ms": 0.15842914581298828,
+            "utc_offset_seconds": 10800,
+            "timezone": "Asia/Nicosia",
+            "timezone_abbreviation": "GMT+3",
+            "elevation": 130.0,
+            "current_units": {
+                "time": "iso8601",
+                "interval": "seconds",
+                "pm2_5": "μg/m³",
+                "pm10": "μg/m³",
+                "carbon_monoxide": "μg/m³",
+                "nitrogen_dioxide": "μg/m³",
+                "ozone": "μg/m³"
+            },
+            "current": {
+                "time": "2026-08-09T19:00",
+                "interval": 3600,
+                "pm2_5": 10.4,
+                "pm10": 17.9,
+                "carbon_monoxide": 134.0,
+                "nitrogen_dioxide": 1.6,
+                "ozone": 100.0
+            }
+        }
+    },
+    {
+        "city": "Prague",
+        "country": "Czechia",
+        "data": {
+            "latitude": 50.1,
+            "longitude": 14.400002,
+            "generationtime_ms": 0.20444393157958984,
+            "utc_offset_seconds": 7200,
+            "timezone": "Europe/Prague",
+            "timezone_abbreviation": "GMT+2",
+            "elevation": 251.0,
+            "current_units": {
+                "time": "iso8601",
+                "interval": "seconds",
+                "pm2_5": "μg/m³",
+                "pm10": "μg/m³",
+                "carbon_monoxide": "μg/m³",
+                "nitrogen_dioxide": "μg/m³",
+                "ozone": "μg/m³"
+            },
+            "current": {
+                "time": "2026-08-09T18:00",
+                "interval": 3600,
+                "pm2_5": 6.2,
+                "pm10": 9.2,
+                "carbon_monoxide": 144.0,
+                "nitrogen_dioxide": 2.2,
+                "ozone": 110.0
+            }
+        }
+    },
+    {
+        "city": "Copenhagen",
+        "country": "Denmark",
+        "data": {
+            "latitude": 55.7,
+            "longitude": 12.600002,
+            "generationtime_ms": 0.3923177719116211,
+            "utc_offset_seconds": 7200,
+            "timezone": "Europe/Copenhagen",
+            "timezone_abbreviation": "GMT+2",
+            "elevation": 10.0,
+            "current_units": {
+                "time": "iso8601",
+                "interval": "seconds",
+                "pm2_5": "μg/m³",
+                "pm10": "μg/m³",
+                "carbon_monoxide": "μg/m³",
+                "nitrogen_dioxide": "μg/m³",
+                "ozone": "μg/m³"
+            },
+            "current": {
+                "time": "2026-08-09T18:00",
+                "interval": 3600,
+                "pm2_5": 6.6,
+                "pm10": 10.8,
+                "carbon_monoxide": 142.0,
+                "nitrogen_dioxide": 5.0,
+                "ozone": 98.0
+            }
+        }
+    },
+    {
+        "city": "Tallinn",
+        "country": "Estonia",
+        "data": {
+            "latitude": 59.4,
+            "longitude": 24.8,
+            "generationtime_ms": 0.25975704193115234,
+            "utc_offset_seconds": 10800,
+            "timezone": "Europe/Tallinn",
+            "timezone_abbreviation": "GMT+3",
+            "elevation": 10.0,
+            "current_units": {
+                "time": "iso8601",
+                "interval": "seconds",
+                "pm2_5": "μg/m³",
+                "pm10": "μg/m³",
+                "carbon_monoxide": "μg/m³",
+                "nitrogen_dioxide": "μg/m³",
+                "ozone": "μg/m³"
+            },
+            "current": {
+                "time": "2026-08-09T19:00",
+                "interval": 3600,
+                "pm2_5": 5.1,
+                "pm10": 7.5,
+                "carbon_monoxide": 133.0,
+                "nitrogen_dioxide": 1.9,
+                "ozone": 83.0
+            }
+        }
+    },
+    {
+        "city": "Helsinki",
+        "country": "Finland",
+        "data": {
+            "latitude": 60.2,
+            "longitude": 24.900002,
+            "generationtime_ms": 0.24616718292236328,
+            "utc_offset_seconds": 10800,
+            "timezone": "Europe/Helsinki",
+            "timezone_abbreviation": "GMT+3",
+            "elevation": 8.0,
+            "current_units": {
+                "time": "iso8601",
+                "interval": "seconds",
+                "pm2_5": "μg/m³",
+                "pm10": "μg/m³",
+                "carbon_monoxide": "μg/m³",
+                "nitrogen_dioxide": "μg/m³",
+                "ozone": "μg/m³"
+            },
+            "current": {
+                "time": "2026-08-09T19:00",
+                "interval": 3600,
+                "pm2_5": 5.1,
+                "pm10": 9.8,
+                "carbon_monoxide": 130.0,
+                "nitrogen_dioxide": 1.8,
+                "ozone": 92.0
+            }
+        }
+    },
+    {
+        "city": "Paris",
+        "country": "France",
+        "data": {
+            "latitude": 48.9,
+            "longitude": 2.3999996,
+            "generationtime_ms": 0.22649765014648438,
+            "utc_offset_seconds": 7200,
+            "timezone": "Europe/Paris",
+            "timezone_abbreviation": "GMT+2",
+            "elevation": 36.0,
+            "current_units": {
+                "time": "iso8601",
+                "interval": "seconds",
+                "pm2_5": "μg/m³",
+                "pm10": "μg/m³",
+                "carbon_monoxide": "μg/m³",
+                "nitrogen_dioxide": "μg/m³",
+                "ozone": "μg/m³"
+            },
+            "current": {
+                "time": "2026-08-09T18:00",
+                "interval": 3600,
+                "pm2_5": 8.1,
+                "pm10": 13.3,
+                "carbon_monoxide": 175.0,
+                "nitrogen_dioxide": 4.8,
+                "ozone": 95.0
+            }
+        }
+    },
+    {
+        "city": "Berlin",
+        "country": "Germany",
+        "data": {
+            "latitude": 52.5,
+            "longitude": 13.400002,
+            "generationtime_ms": 0.1800060272216797,
+            "utc_offset_seconds": 7200,
+            "timezone": "Europe/Berlin",
+            "timezone_abbreviation": "GMT+2",
+            "elevation": 37.0,
+            "current_units": {
+                "time": "iso8601",
+                "interval": "seconds",
+                "pm2_5": "μg/m³",
+                "pm10": "μg/m³",
+                "carbon_monoxide": "μg/m³",
+                "nitrogen_dioxide": "μg/m³",
+                "ozone": "μg/m³"
+            },
+            "current": {
+                "time": "2026-08-09T18:00",
+                "interval": 3600,
+                "pm2_5": 6.6,
+                "pm10": 10.7,
+                "carbon_monoxide": 149.0,
+                "nitrogen_dioxide": 3.6,
+                "ozone": 114.0
+            }
+        }
+    },
+    {
+        "city": "Athens",
+        "country": "Greece",
+        "data": {
+            "latitude": 38.0,
+            "longitude": 23.7,
+            "generationtime_ms": 0.43785572052001953,
+            "utc_offset_seconds": 10800,
+            "timezone": "Europe/Athens",
+            "timezone_abbreviation": "GMT+3",
+            "elevation": 92.0,
+            "current_units": {
+                "time": "iso8601",
+                "interval": "seconds",
+                "pm2_5": "μg/m³",
+                "pm10": "μg/m³",
+                "carbon_monoxide": "μg/m³",
+                "nitrogen_dioxide": "μg/m³",
+                "ozone": "μg/m³"
+            },
+            "current": {
+                "time": "2026-08-09T19:00",
+                "interval": 3600,
+                "pm2_5": 10.2,
+                "pm10": 13.0,
+                "carbon_monoxide": 163.0,
+                "nitrogen_dioxide": 5.7,
+                "ozone": 92.0
+            }
+        }
+    },
+    {
+        "city": "Budapest",
+        "country": "Hungary",
+        "data": {
+            "latitude": 47.5,
+            "longitude": 19.0,
+            "generationtime_ms": 0.22172927856445312,
+            "utc_offset_seconds": 7200,
+            "timezone": "Europe/Budapest",
+            "timezone_abbreviation": "GMT+2",
+            "elevation": 113.0,
+            "current_units": {
+                "time": "iso8601",
+                "interval": "seconds",
+                "pm2_5": "μg/m³",
+                "pm10": "μg/m³",
+                "carbon_monoxide": "μg/m³",
+                "nitrogen_dioxide": "μg/m³",
+                "ozone": "μg/m³"
+            },
+            "current": {
+                "time": "2026-08-09T18:00",
+                "interval": 3600,
+                "pm2_5": 5.6,
+                "pm10": 9.9,
+                "carbon_monoxide": 133.0,
+                "nitrogen_dioxide": 4.4,
+                "ozone": 110.0
+            }
+        }
+    },
+    {
+        "city": "Reykjavik",
+        "country": "Iceland",
+        "data": {
+            "latitude": 64.100006,
+            "longitude": -21.9,
+            "generationtime_ms": 0.6667375564575195,
+            "utc_offset_seconds": 0,
+            "timezone": "Atlantic/Reykjavik",
+            "timezone_abbreviation": "GMT",
+            "elevation": 7.0,
+            "current_units": {
+                "time": "iso8601",
+                "interval": "seconds",
+                "pm2_5": "μg/m³",
+                "pm10": "μg/m³",
+                "carbon_monoxide": "μg/m³",
+                "nitrogen_dioxide": "μg/m³",
+                "ozone": "μg/m³"
+            },
+            "current": {
+                "time": "2026-08-09T16:00",
+                "interval": 3600,
+                "pm2_5": 1.5,
+                "pm10": 2.1,
+                "carbon_monoxide": 124.0,
+                "nitrogen_dioxide": 0.5,
+                "ozone": 48.0
+            }
+        }
+    },
+    {
+        "city": "Dublin",
+        "country": "Ireland",
+        "data": {
+            "latitude": 53.300003,
+            "longitude": -6.299999,
+            "generationtime_ms": 0.48720836639404297,
+            "utc_offset_seconds": 3600,
+            "timezone": "Europe/Dublin",
+            "timezone_abbreviation": "GMT+1",
+            "elevation": 11.0,
+            "current_units": {
+                "time": "iso8601",
+                "interval": "seconds",
+                "pm2_5": "μg/m³",
+                "pm10": "μg/m³",
+                "carbon_monoxide": "μg/m³",
+                "nitrogen_dioxide": "μg/m³",
+                "ozone": "μg/m³"
+            },
+            "current": {
+                "time": "2026-08-09T17:00",
+                "interval": 3600,
+                "pm2_5": 4.2,
+                "pm10": 7.4,
+                "carbon_monoxide": 118.0,
+                "nitrogen_dioxide": 3.8,
+                "ozone": 57.0
+            }
+        }
+    },
+    {
+        "city": "Rome",
+        "country": "Italy",
+        "data": {
+            "latitude": 41.9,
+            "longitude": 12.5,
+            "generationtime_ms": 0.1895427703857422,
+            "utc_offset_seconds": 7200,
+            "timezone": "Europe/Rome",
+            "timezone_abbreviation": "GMT+2",
+            "elevation": 58.0,
+            "current_units": {
+                "time": "iso8601",
+                "interval": "seconds",
+                "pm2_5": "μg/m³",
+                "pm10": "μg/m³",
+                "carbon_monoxide": "μg/m³",
+                "nitrogen_dioxide": "μg/m³",
+                "ozone": "μg/m³"
+            },
+            "current": {
+                "time": "2026-08-09T18:00",
+                "interval": 3600,
+                "pm2_5": 11.0,
+                "pm10": 17.7,
+                "carbon_monoxide": 158.0,
+                "nitrogen_dioxide": 2.3,
+                "ozone": 119.0
+            }
+        }
+    },
+    {
+        "city": "Pristina",
+        "country": "Kosovo",
+        "data": {
+            "latitude": 42.7,
+            "longitude": 21.2,
+            "generationtime_ms": 0.21183490753173828,
+            "utc_offset_seconds": 7200,
+            "timezone": "Europe/Belgrade",
+            "timezone_abbreviation": "GMT+2",
+            "elevation": 599.0,
+            "current_units": {
+                "time": "iso8601",
+                "interval": "seconds",
+                "pm2_5": "μg/m³",
+                "pm10": "μg/m³",
+                "carbon_monoxide": "μg/m³",
+                "nitrogen_dioxide": "μg/m³",
+                "ozone": "μg/m³"
+            },
+            "current": {
+                "time": "2026-08-09T18:00",
+                "interval": 3600,
+                "pm2_5": 8.5,
+                "pm10": 11.3,
+                "carbon_monoxide": 150.0,
+                "nitrogen_dioxide": 1.6,
+                "ozone": 95.0
+            }
+        }
+    },
+    {
+        "city": "Riga",
+        "country": "Latvia",
+        "data": {
+            "latitude": 56.9,
+            "longitude": 24.100002,
+            "generationtime_ms": 0.240325927734375,
+            "utc_offset_seconds": 10800,
+            "timezone": "Europe/Riga",
+            "timezone_abbreviation": "GMT+3",
+            "elevation": 17.0,
+            "current_units": {
+                "time": "iso8601",
+                "interval": "seconds",
+                "pm2_5": "μg/m³",
+                "pm10": "μg/m³",
+                "carbon_monoxide": "μg/m³",
+                "nitrogen_dioxide": "μg/m³",
+                "ozone": "μg/m³"
+            },
+            "current": {
+                "time": "2026-08-09T19:00",
+                "interval": 3600,
+                "pm2_5": 5.1,
+                "pm10": 8.2,
+                "carbon_monoxide": 142.0,
+                "nitrogen_dioxide": 2.9,
+                "ozone": 71.0
+            }
+        }
+    },
+    {
+        "city": "Vaduz",
+        "country": "Liechtenstein",
+        "data": {
+            "latitude": 47.1,
+            "longitude": 9.5,
+            "generationtime_ms": 0.1418590545654297,
+            "utc_offset_seconds": 7200,
+            "timezone": "Europe/Vaduz",
+            "timezone_abbreviation": "GMT+2",
+            "elevation": 464.0,
+            "current_units": {
+                "time": "iso8601",
+                "interval": "seconds",
+                "pm2_5": "μg/m³",
+                "pm10": "μg/m³",
+                "carbon_monoxide": "μg/m³",
+                "nitrogen_dioxide": "μg/m³",
+                "ozone": "μg/m³"
+            },
+            "current": {
+                "time": "2026-08-09T18:00",
+                "interval": 3600,
+                "pm2_5": 9.9,
+                "pm10": 15.9,
+                "carbon_monoxide": 116.0,
+                "nitrogen_dioxide": 0.6,
+                "ozone": 82.0
+            }
+        }
+    },
+    {
+        "city": "Vilnius",
+        "country": "Lithuania",
+        "data": {
+            "latitude": 54.7,
+            "longitude": 25.3,
+            "generationtime_ms": 0.1747608184814453,
+            "utc_offset_seconds": 10800,
+            "timezone": "Europe/Vilnius",
+            "timezone_abbreviation": "GMT+3",
+            "elevation": 111.0,
+            "current_units": {
+                "time": "iso8601",
+                "interval": "seconds",
+                "pm2_5": "μg/m³",
+                "pm10": "μg/m³",
+                "carbon_monoxide": "μg/m³",
+                "nitrogen_dioxide": "μg/m³",
+                "ozone": "μg/m³"
+            },
+            "current": {
+                "time": "2026-08-09T19:00",
+                "interval": 3600,
+                "pm2_5": 3.6,
+                "pm10": 5.8,
+                "carbon_monoxide": 127.0,
+                "nitrogen_dioxide": 1.4,
+                "ozone": 72.0
+            }
+        }
+    },
+    {
+        "city": "Luxembourg",
+        "country": "Luxembourg",
+        "data": {
+            "latitude": 49.6,
+            "longitude": 6.1000004,
+            "generationtime_ms": 0.2199411392211914,
+            "utc_offset_seconds": 7200,
+            "timezone": "Europe/Luxembourg",
+            "timezone_abbreviation": "GMT+2",
+            "elevation": 316.0,
+            "current_units": {
+                "time": "iso8601",
+                "interval": "seconds",
+                "pm2_5": "μg/m³",
+                "pm10": "μg/m³",
+                "carbon_monoxide": "μg/m³",
+                "nitrogen_dioxide": "μg/m³",
+                "ozone": "μg/m³"
+            },
+            "current": {
+                "time": "2026-08-09T18:00",
+                "interval": 3600,
+                "pm2_5": 7.3,
+                "pm10": 14.1,
+                "carbon_monoxide": 146.0,
+                "nitrogen_dioxide": 2.2,
+                "ozone": 92.0
+            }
+        }
+    },
+    {
+        "city": "Valletta",
+        "country": "Malta",
+        "data": {
+            "latitude": 35.9,
+            "longitude": 14.5,
+            "generationtime_ms": 0.2620220184326172,
+            "utc_offset_seconds": 7200,
+            "timezone": "Europe/Malta",
+            "timezone_abbreviation": "GMT+2",
+            "elevation": 48.0,
+            "current_units": {
+                "time": "iso8601",
+                "interval": "seconds",
+                "pm2_5": "μg/m³",
+                "pm10": "μg/m³",
+                "carbon_monoxide": "μg/m³",
+                "nitrogen_dioxide": "μg/m³",
+                "ozone": "μg/m³"
+            },
+            "current": {
+                "time": "2026-08-09T18:00",
+                "interval": 3600,
+                "pm2_5": 16.0,
+                "pm10": 25.3,
+                "carbon_monoxide": 147.0,
+                "nitrogen_dioxide": 7.8,
+                "ozone": 128.0
+            }
+        }
+    },
+    {
+        "city": "Chisinau",
+        "country": "Moldova",
+        "data": {
+            "latitude": 47.0,
+            "longitude": 28.900002,
+            "generationtime_ms": 0.13768672943115234,
+            "utc_offset_seconds": 10800,
+            "timezone": "Europe/Chisinau",
+            "timezone_abbreviation": "GMT+3",
+            "elevation": 41.0,
+            "current_units": {
+                "time": "iso8601",
+                "interval": "seconds",
+                "pm2_5": "μg/m³",
+                "pm10": "μg/m³",
+                "carbon_monoxide": "μg/m³",
+                "nitrogen_dioxide": "μg/m³",
+                "ozone": "μg/m³"
+            },
+            "current": {
+                "time": "2026-08-09T19:00",
+                "interval": 3600,
+                "pm2_5": 5.4,
+                "pm10": 7.6,
+                "carbon_monoxide": 127.0,
+                "nitrogen_dioxide": 2.5,
+                "ozone": 85.0
+            }
+        }
+    },
+    {
+        "city": "Monaco",
+        "country": "Monaco",
+        "data": {
+            "latitude": 43.7,
+            "longitude": 7.4000015,
+            "generationtime_ms": 0.3706216812133789,
+            "utc_offset_seconds": 7200,
+            "timezone": "Europe/Monaco",
+            "timezone_abbreviation": "GMT+2",
+            "elevation": 74.0,
+            "current_units": {
+                "time": "iso8601",
+                "interval": "seconds",
+                "pm2_5": "μg/m³",
+                "pm10": "μg/m³",
+                "carbon_monoxide": "μg/m³",
+                "nitrogen_dioxide": "μg/m³",
+                "ozone": "μg/m³"
+            },
+            "current": {
+                "time": "2026-08-09T18:00",
+                "interval": 3600,
+                "pm2_5": 10.9,
+                "pm10": 16.5,
+                "carbon_monoxide": 182.0,
+                "nitrogen_dioxide": 3.1,
+                "ozone": 145.0
+            }
+        }
+    },
+    {
+        "city": "Podgorica",
+        "country": "Montenegro",
+        "data": {
+            "latitude": 42.4,
+            "longitude": 19.3,
+            "generationtime_ms": 0.2485513687133789,
+            "utc_offset_seconds": 7200,
+            "timezone": "Europe/Podgorica",
+            "timezone_abbreviation": "GMT+2",
+            "elevation": 46.0,
+            "current_units": {
+                "time": "iso8601",
+                "interval": "seconds",
+                "pm2_5": "μg/m³",
+                "pm10": "μg/m³",
+                "carbon_monoxide": "μg/m³",
+                "nitrogen_dioxide": "μg/m³",
+                "ozone": "μg/m³"
+            },
+            "current": {
+                "time": "2026-08-09T18:00",
+                "interval": 3600,
+                "pm2_5": 11.7,
+                "pm10": 16.1,
+                "carbon_monoxide": 159.0,
+                "nitrogen_dioxide": 1.6,
+                "ozone": 109.0
+            }
+        }
+    },
+    {
+        "city": "Amsterdam",
+        "country": "Netherlands",
+        "data": {
+            "latitude": 52.4,
+            "longitude": 4.8999996,
+            "generationtime_ms": 0.2092123031616211,
+            "utc_offset_seconds": 7200,
+            "timezone": "Europe/Amsterdam",
+            "timezone_abbreviation": "GMT+2",
+            "elevation": 5.0,
+            "current_units": {
+                "time": "iso8601",
+                "interval": "seconds",
+                "pm2_5": "μg/m³",
+                "pm10": "μg/m³",
+                "carbon_monoxide": "μg/m³",
+                "nitrogen_dioxide": "μg/m³",
+                "ozone": "μg/m³"
+            },
+            "current": {
+                "time": "2026-08-09T18:00",
+                "interval": 3600,
+                "pm2_5": 7.8,
+                "pm10": 11.7,
+                "carbon_monoxide": 172.0,
+                "nitrogen_dioxide": 7.9,
+                "ozone": 114.0
+            }
+        }
+    },
+    {
+        "city": "Skopje",
+        "country": "North Macedonia",
+        "data": {
+            "latitude": 42.0,
+            "longitude": 21.400002,
+            "generationtime_ms": 0.1308917999267578,
+            "utc_offset_seconds": 7200,
+            "timezone": "Europe/Skopje",
+            "timezone_abbreviation": "GMT+2",
+            "elevation": 250.0,
+            "current_units": {
+                "time": "iso8601",
+                "interval": "seconds",
+                "pm2_5": "μg/m³",
+                "pm10": "μg/m³",
+                "carbon_monoxide": "μg/m³",
+                "nitrogen_dioxide": "μg/m³",
+                "ozone": "μg/m³"
+            },
+            "current": {
+                "time": "2026-08-09T18:00",
+                "interval": 3600,
+                "pm2_5": 11.3,
+                "pm10": 14.2,
+                "carbon_monoxide": 143.0,
+                "nitrogen_dioxide": 2.8,
+                "ozone": 100.0
+            }
+        }
+    },
+    {
+        "city": "Oslo",
+        "country": "Norway",
+        "data": {
+            "latitude": 59.9,
+            "longitude": 10.799999,
+            "generationtime_ms": 0.2243518829345703,
+            "utc_offset_seconds": 7200,
+            "timezone": "Europe/Oslo",
+            "timezone_abbreviation": "GMT+2",
+            "elevation": 21.0,
+            "current_units": {
+                "time": "iso8601",
+                "interval": "seconds",
+                "pm2_5": "μg/m³",
+                "pm10": "μg/m³",
+                "carbon_monoxide": "μg/m³",
+                "nitrogen_dioxide": "μg/m³",
+                "ozone": "μg/m³"
+            },
+            "current": {
+                "time": "2026-08-09T18:00",
+                "interval": 3600,
+                "pm2_5": 6.2,
+                "pm10": 10.7,
+                "carbon_monoxide": 152.0,
+                "nitrogen_dioxide": 3.8,
+                "ozone": 95.0
+            }
+        }
+    },
+    {
+        "city": "Warsaw",
+        "country": "Poland",
+        "data": {
+            "latitude": 52.2,
+            "longitude": 21.0,
+            "generationtime_ms": 0.26106834411621094,
+            "utc_offset_seconds": 7200,
+            "timezone": "Europe/Warsaw",
+            "timezone_abbreviation": "GMT+2",
+            "elevation": 113.0,
+            "current_units": {
+                "time": "iso8601",
+                "interval": "seconds",
+                "pm2_5": "μg/m³",
+                "pm10": "μg/m³",
+                "carbon_monoxide": "μg/m³",
+                "nitrogen_dioxide": "μg/m³",
+                "ozone": "μg/m³"
+            },
+            "current": {
+                "time": "2026-08-09T18:00",
+                "interval": 3600,
+                "pm2_5": 7.1,
+                "pm10": 10.6,
+                "carbon_monoxide": 138.0,
+                "nitrogen_dioxide": 3.6,
+                "ozone": 93.0
+            }
+        }
+    },
+    {
+        "city": "Lisbon",
+        "country": "Portugal",
+        "data": {
+            "latitude": 38.7,
+            "longitude": -9.099999,
+            "generationtime_ms": 0.34999847412109375,
+            "utc_offset_seconds": 3600,
+            "timezone": "Europe/Lisbon",
+            "timezone_abbreviation": "GMT+1",
+            "elevation": 66.0,
+            "current_units": {
+                "time": "iso8601",
+                "interval": "seconds",
+                "pm2_5": "μg/m³",
+                "pm10": "μg/m³",
+                "carbon_monoxide": "μg/m³",
+                "nitrogen_dioxide": "μg/m³",
+                "ozone": "μg/m³"
+            },
+            "current": {
+                "time": "2026-08-09T17:00",
+                "interval": 3600,
+                "pm2_5": 2.7,
+                "pm10": 4.5,
+                "carbon_monoxide": 125.0,
+                "nitrogen_dioxide": 4.0,
+                "ozone": 60.0
+            }
+        }
+    },
+    {
+        "city": "Bucharest",
+        "country": "Romania",
+        "data": {
+            "latitude": 44.4,
+            "longitude": 26.100002,
+            "generationtime_ms": 0.8482933044433594,
+            "utc_offset_seconds": 10800,
+            "timezone": "Europe/Bucharest",
+            "timezone_abbreviation": "GMT+3",
+            "elevation": 72.0,
+            "current_units": {
+                "time": "iso8601",
+                "interval": "seconds",
+                "pm2_5": "μg/m³",
+                "pm10": "μg/m³",
+                "carbon_monoxide": "μg/m³",
+                "nitrogen_dioxide": "μg/m³",
+                "ozone": "μg/m³"
+            },
+            "current": {
+                "time": "2026-08-09T19:00",
+                "interval": 3600,
+                "pm2_5": 5.4,
+                "pm10": 8.0,
+                "carbon_monoxide": 134.0,
+                "nitrogen_dioxide": 2.9,
+                "ozone": 90.0
+            }
+        }
+    },
+    {
+        "city": "San Marino",
+        "country": "San Marino",
+        "data": {
+            "latitude": 43.9,
+            "longitude": 12.5,
+            "generationtime_ms": 0.6051063537597656,
+            "utc_offset_seconds": 7200,
+            "timezone": "Europe/San_Marino",
+            "timezone_abbreviation": "GMT+2",
+            "elevation": 390.0,
+            "current_units": {
+                "time": "iso8601",
+                "interval": "seconds",
+                "pm2_5": "μg/m³",
+                "pm10": "μg/m³",
+                "carbon_monoxide": "μg/m³",
+                "nitrogen_dioxide": "μg/m³",
+                "ozone": "μg/m³"
+            },
+            "current": {
+                "time": "2026-08-09T18:00",
+                "interval": 3600,
+                "pm2_5": 7.6,
+                "pm10": 11.7,
+                "carbon_monoxide": 151.0,
+                "nitrogen_dioxide": 1.0,
+                "ozone": 116.0
+            }
+        }
+    },
+    {
+        "city": "Belgrade",
+        "country": "Serbia",
+        "data": {
+            "latitude": 44.8,
+            "longitude": 20.400002,
+            "generationtime_ms": 0.29659271240234375,
+            "utc_offset_seconds": 7200,
+            "timezone": "Europe/Belgrade",
+            "timezone_abbreviation": "GMT+2",
+            "elevation": 169.0,
+            "current_units": {
+                "time": "iso8601",
+                "interval": "seconds",
+                "pm2_5": "μg/m³",
+                "pm10": "μg/m³",
+                "carbon_monoxide": "μg/m³",
+                "nitrogen_dioxide": "μg/m³",
+                "ozone": "μg/m³"
+            },
+            "current": {
+                "time": "2026-08-09T18:00",
+                "interval": 3600,
+                "pm2_5": 6.0,
+                "pm10": 9.8,
+                "carbon_monoxide": 149.0,
+                "nitrogen_dioxide": 4.5,
+                "ozone": 104.0
+            }
+        }
+    },
+    {
+        "city": "Bratislava",
+        "country": "Slovakia",
+        "data": {
+            "latitude": 48.1,
+            "longitude": 17.100002,
+            "generationtime_ms": 0.20253658294677734,
+            "utc_offset_seconds": 7200,
+            "timezone": "Europe/Bratislava",
+            "timezone_abbreviation": "GMT+2",
+            "elevation": 157.0,
+            "current_units": {
+                "time": "iso8601",
+                "interval": "seconds",
+                "pm2_5": "μg/m³",
+                "pm10": "μg/m³",
+                "carbon_monoxide": "μg/m³",
+                "nitrogen_dioxide": "μg/m³",
+                "ozone": "μg/m³"
+            },
+            "current": {
+                "time": "2026-08-09T18:00",
+                "interval": 3600,
+                "pm2_5": 6.1,
+                "pm10": 9.9,
+                "carbon_monoxide": 132.0,
+                "nitrogen_dioxide": 3.4,
+                "ozone": 109.0
+            }
+        }
+    },
+    {
+        "city": "Ljubljana",
+        "country": "Slovenia",
+        "data": {
+            "latitude": 46.1,
+            "longitude": 14.5,
+            "generationtime_ms": 0.15020370483398438,
+            "utc_offset_seconds": 7200,
+            "timezone": "Europe/Ljubljana",
+            "timezone_abbreviation": "GMT+2",
+            "elevation": 299.0,
+            "current_units": {
+                "time": "iso8601",
+                "interval": "seconds",
+                "pm2_5": "μg/m³",
+                "pm10": "μg/m³",
+                "carbon_monoxide": "μg/m³",
+                "nitrogen_dioxide": "μg/m³",
+                "ozone": "μg/m³"
+            },
+            "current": {
+                "time": "2026-08-09T18:00",
+                "interval": 3600,
+                "pm2_5": 6.9,
+                "pm10": 10.5,
+                "carbon_monoxide": 145.0,
+                "nitrogen_dioxide": 1.7,
+                "ozone": 103.0
+            }
+        }
+    },
+    {
+        "city": "Madrid",
+        "country": "Spain",
+        "data": {
+            "latitude": 40.4,
+            "longitude": -3.6999989,
+            "generationtime_ms": 0.1308917999267578,
+            "utc_offset_seconds": 7200,
+            "timezone": "Europe/Madrid",
+            "timezone_abbreviation": "GMT+2",
+            "elevation": 666.0,
+            "current_units": {
+                "time": "iso8601",
+                "interval": "seconds",
+                "pm2_5": "μg/m³",
+                "pm10": "μg/m³",
+                "carbon_monoxide": "μg/m³",
+                "nitrogen_dioxide": "μg/m³",
+                "ozone": "μg/m³"
+            },
+            "current": {
+                "time": "2026-08-09T18:00",
+                "interval": 3600,
+                "pm2_5": 17.0,
+                "pm10": 42.7,
+                "carbon_monoxide": 112.0,
+                "nitrogen_dioxide": 1.4,
+                "ozone": 73.0
+            }
+        }
+    },
+    {
+        "city": "Stockholm",
+        "country": "Sweden",
+        "data": {
+            "latitude": 59.300003,
+            "longitude": 18.100002,
+            "generationtime_ms": 0.31244754791259766,
+            "utc_offset_seconds": 7200,
+            "timezone": "Europe/Stockholm",
+            "timezone_abbreviation": "GMT+2",
+            "elevation": 24.0,
+            "current_units": {
+                "time": "iso8601",
+                "interval": "seconds",
+                "pm2_5": "μg/m³",
+                "pm10": "μg/m³",
+                "carbon_monoxide": "μg/m³",
+                "nitrogen_dioxide": "μg/m³",
+                "ozone": "μg/m³"
+            },
+            "current": {
+                "time": "2026-08-09T18:00",
+                "interval": 3600,
+                "pm2_5": 4.7,
+                "pm10": 7.4,
+                "carbon_monoxide": 138.0,
+                "nitrogen_dioxide": 2.6,
+                "ozone": 81.0
+            }
+        }
+    },
+    {
+        "city": "Bern",
+        "country": "Switzerland",
+        "data": {
+            "latitude": 46.9,
+            "longitude": 7.4000015,
+            "generationtime_ms": 0.4096031188964844,
+            "utc_offset_seconds": 7200,
+            "timezone": "Europe/Zurich",
+            "timezone_abbreviation": "GMT+2",
+            "elevation": 554.0,
+            "current_units": {
+                "time": "iso8601",
+                "interval": "seconds",
+                "pm2_5": "μg/m³",
+                "pm10": "μg/m³",
+                "carbon_monoxide": "μg/m³",
+                "nitrogen_dioxide": "μg/m³",
+                "ozone": "μg/m³"
+            },
+            "current": {
+                "time": "2026-08-09T18:00",
+                "interval": 3600,
+                "pm2_5": 6.6,
+                "pm10": 11.8,
+                "carbon_monoxide": 128.0,
+                "nitrogen_dioxide": 1.7,
+                "ozone": 89.0
+            }
+        }
+    },
+    {
+        "city": "Kyiv",
+        "country": "Ukraine",
+        "data": {
+            "latitude": 50.5,
+            "longitude": 30.5,
+            "generationtime_ms": 0.1678466796875,
+            "utc_offset_seconds": 10800,
+            "timezone": "Europe/Kyiv",
+            "timezone_abbreviation": "GMT+3",
+            "elevation": 155.0,
+            "current_units": {
+                "time": "iso8601",
+                "interval": "seconds",
+                "pm2_5": "μg/m³",
+                "pm10": "μg/m³",
+                "carbon_monoxide": "μg/m³",
+                "nitrogen_dioxide": "μg/m³",
+                "ozone": "μg/m³"
+            },
+            "current": {
+                "time": "2026-08-09T19:00",
+                "interval": 3600,
+                "pm2_5": 4.2,
+                "pm10": 5.9,
+                "carbon_monoxide": 132.0,
+                "nitrogen_dioxide": 3.0,
+                "ozone": 75.0
+            }
+        }
+    },
+    {
+        "city": "London",
+        "country": "United Kingdom",
+        "data": {
+            "latitude": 51.5,
+            "longitude": -0.10000038,
+            "generationtime_ms": 0.32591819763183594,
+            "utc_offset_seconds": 3600,
+            "timezone": "Europe/London",
+            "timezone_abbreviation": "GMT+1",
+            "elevation": 16.0,
+            "current_units": {
+                "time": "iso8601",
+                "interval": "seconds",
+                "pm2_5": "μg/m³",
+                "pm10": "μg/m³",
+                "carbon_monoxide": "μg/m³",
+                "nitrogen_dioxide": "μg/m³",
+                "ozone": "μg/m³"
+            },
+            "current": {
+                "time": "2026-08-09T17:00",
+                "interval": 3600,
+                "pm2_5": 8.4,
+                "pm10": 17.3,
+                "carbon_monoxide": 153.0,
+                "nitrogen_dioxide": 5.0,
+                "ozone": 98.0
+            }
+        }
+    },
+    {
+        "city": "Vatican City",
+        "country": "Vatican City",
+        "data": {
+            "latitude": 41.9,
+            "longitude": 12.5,
+            "generationtime_ms": 0.16760826110839844,
+            "utc_offset_seconds": 7200,
+            "timezone": "Europe/Vatican",
+            "timezone_abbreviation": "GMT+2",
+            "elevation": 50.0,
+            "current_units": {
+                "time": "iso8601",
+                "interval": "seconds",
+                "pm2_5": "μg/m³",
+                "pm10": "μg/m³",
+                "carbon_monoxide": "μg/m³",
+                "nitrogen_dioxide": "μg/m³",
+                "ozone": "μg/m³"
+            },
+            "current": {
+                "time": "2026-08-09T18:00",
+                "interval": 3600,
+                "pm2_5": 11.0,
+                "pm10": 17.7,
+                "carbon_monoxide": 158.0,
+                "nitrogen_dioxide": 2.3,
+                "ozone": 119.0
+            }
+        }
+    }
+]

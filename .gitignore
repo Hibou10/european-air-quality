@@ -1,0 +1,33 @@
+# Evidence
+.evidence/template
+.evidence/meta
+.svelte-kit
+build
+static/data
+
+# Node.js
+node_modules
+
+# Environment / Secrets
+.env
+*.options.yaml
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# dbt generated files
+air_quality_dbt/target/
+air_quality_dbt/logs/
+air_quality_dbt/dbt_packages/
+
+# VS Code
+.vscode/settings.json
+
+# OS
+.DS_Store
+
+
+# Logs
+logs/

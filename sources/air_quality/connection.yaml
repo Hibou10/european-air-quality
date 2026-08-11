@@ -1,0 +1,8 @@
+# This file was automatically generated
+name: air_quality
+type: postgres
+options:
+  database: air_quality
+  host: localhost
+  port: 5432
+  schema: analytics

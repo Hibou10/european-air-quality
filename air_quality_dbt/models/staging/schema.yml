@@ -1,0 +1,22 @@
+version: 2
+
+models:
+  - name: stg_air_quality
+
+    columns:
+      - name: measurement_id
+        tests:
+          - not_null
+          - unique
+
+      - name: city
+        tests:
+          - not_null
+
+      - name: country
+        tests:
+          - not_null
+
+      - name: measurement_time
+        tests:
+          - not_null
