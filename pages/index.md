@@ -2,13 +2,14 @@
 title: European Air Quality
 ---
 
-# European Air Quality
 
 Current air quality overview across European capitals.
 
+**Latest data:** {last_measurement[0].last_measurement}
+
 
 <!-- ====================================================== -->
-<!-- BASE DATA: Lädt alle Daten aus unserem dbt Mart        -->
+<!-- BASE DATA: Lädt alle Daten aus dbt Mart        -->
 <!-- ====================================================== -->
 
 ```sql air_quality_data
@@ -18,7 +19,7 @@ from air_quality.mart_city_air_quality
 
 
 <!-- ====================================================== -->
-<!-- FRAGE 7: Wie viele Hauptstädte vergleichen wir?        -->
+<!--  Wie viele Hauptstädte vergleichen wir?        -->
 <!-- ====================================================== -->
 
 ```sql city_count
@@ -29,7 +30,7 @@ from ${air_quality_data}
 
 
 <!-- ====================================================== -->
-<!-- FRAGE 1A: Welche Hauptstadt hat den höchsten PM2.5?    -->
+<!--  Welche Hauptstadt hat den höchsten PM2.5?    -->
 <!-- ====================================================== -->
 
 ```sql highest_pm25
@@ -43,7 +44,7 @@ limit 1
 
 
 <!-- ====================================================== -->
-<!-- FRAGE 1B: Welche Hauptstadt hat den niedrigsten PM2.5? -->
+<!--  Welche Hauptstadt hat den niedrigsten PM2.5? -->
 <!-- ====================================================== -->
 
 ```sql lowest_pm25
@@ -57,7 +58,7 @@ limit 1
 
 
 <!-- ====================================================== -->
-<!-- FRAGE 2: Welche Hauptstadt hat den höchsten PM10?      -->
+<!-- Welche Hauptstadt hat den höchsten PM10?      -->
 <!-- ====================================================== -->
 
 ```sql highest_pm10
@@ -69,19 +70,14 @@ from ${air_quality_data}
 where pm10_rank = 1
 ```
 
-
 <!-- ====================================================== -->
-<!-- FRAGE 3: Welche Hauptstädte haben hohe Ozonwerte?      -->
+<!-- Wann wurden die angezeigten Air Quality Daten gemessen? -->
 <!-- ====================================================== -->
 
-```sql highest_ozone
+```sql last_measurement
 select
-    city,
-    country,
-    ozone
+    strftime(max(measurement_time), '%d %b %Y, %H:%M') as last_measurement
 from ${air_quality_data}
-where ozone_rank <= 10
-order by ozone desc
 ```
 
 
@@ -89,7 +85,7 @@ order by ozone desc
 <!-- KPI OVERVIEW                                           -->
 <!-- ====================================================== -->
 
-<Grid cols=4>
+<Grid cols=5>
 
 <Group>
 
@@ -98,6 +94,7 @@ order by ozone desc
 <BigValue
     data={city_count}
     value=total_cities
+    description="Capitals Analyzed"
 />
 
 </Group>
@@ -110,7 +107,8 @@ order by ozone desc
 <BigValue
     data={highest_pm25}
     value=pm2_5
-    fmt="0.0"
+    title="(µg/m³)"
+    fmt=num1
 />
 
 **{highest_pm25[0].city}**
@@ -125,7 +123,8 @@ order by ozone desc
 <BigValue
     data={lowest_pm25}
     value=pm2_5
-    fmt="0.0"
+    title="(µg/m³)"
+    fmt=num1
 />
 
 **{lowest_pm25[0].city}**
@@ -140,7 +139,8 @@ order by ozone desc
 <BigValue
     data={highest_pm10}
     value=pm10
-    fmt="0.0"
+    title="(µg/m³)"
+    fmt=num1
 />
 
 **{highest_pm10[0].city}**
@@ -149,18 +149,48 @@ order by ozone desc
 
 </Grid>
 
-
 <!-- ====================================================== -->
-<!-- OZONE OVERVIEW                                         -->
+<!-- Air Quality Across Europe PointMap                                -->
 <!-- ====================================================== -->
 
-## Ozone Overview
+## Air Quality Across Europe
 
-<FunnelChart
-    data={highest_ozone}
-    nameCol=city
-    valueCol=ozone
-    funnelSort=ascending
-    title="Top 10 Capitals by Ozone Level"
-    funnelAlign=left
+<PointMap
+    data={air_quality_data}
+    lat=latitude
+    long=longitude
+    pointName=city
+    height=500
+    startingLat=52
+    startingLong=15
+    startingZoom=4
+    basemap={`https://tile.openstreetmap.org/{z}/{x}/{y}.png`}
+    attribution='© OpenStreetMap contributors'
+    tooltip={[
+        {id: 'city', showColumnName: false},
+        {id: 'country', title: 'Country'},
+        {id: 'pm2_5', title: 'PM2.5 (µg/m³)'},
+        {id: 'pm10', title: 'PM10 (µg/m³)'},
+        {id: 'ozone', title: 'Ozone (µg/m³)'},
+        {id: 'nitrogen_dioxide', title: 'NO₂ (µg/m³)'},
+        {id: 'carbon_monoxide', title: 'CO (µg/m³)'}
+    ]}
 />
+
+<!-- ====================================================== -->
+<!-- PM2.5 vs PM10                                          -->
+<!-- ====================================================== -->
+
+## PM2.5 vs PM10 Across European Capitals
+
+<ScatterPlot
+    data={air_quality_data}
+    x=pm10
+    y=pm2_5
+    xAxisTitle="PM10 (µg/m³)"
+    yAxisTitle="PM2.5 (µg/m³)"
+    tooltipTitle=city
+    pointSize=10
+/>
+
+
