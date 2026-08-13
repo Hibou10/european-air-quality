@@ -15,7 +15,7 @@ def get_air_quality(city):
             "nitrogen_dioxide",
             "ozone",
         ],
-        "timezone": "auto",
+        "timezone": "UTC",
     }
 
     response = requests.get(

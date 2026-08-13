@@ -3,9 +3,9 @@ title: European Air Quality
 ---
 
 
-Current air quality overview across European capitals.
+Latest available air quality snapshot across European capitals.
 
-**Latest data:** {last_measurement[0].last_measurement}
+**Latest data:** {last_measurement[0].last_measurement} UTC
 
 
 <!-- ====================================================== -->
@@ -67,7 +67,8 @@ select
     country,
     pm10
 from ${air_quality_data}
-where pm10_rank = 1
+order by pm10 desc
+limit 1
 ```
 
 <!-- ====================================================== -->
@@ -76,8 +77,10 @@ where pm10_rank = 1
 
 ```sql last_measurement
 select
-    strftime(max(measurement_time), '%d %b %Y, %H:%M') as last_measurement
+    measurement_time_display as last_measurement
 from ${air_quality_data}
+order by measurement_time desc
+limit 1
 ```
 
 
@@ -85,7 +88,7 @@ from ${air_quality_data}
 <!-- KPI OVERVIEW                                           -->
 <!-- ====================================================== -->
 
-<Grid cols=5>
+<Grid cols=4>
 
 <Group>
 
@@ -192,5 +195,3 @@ from ${air_quality_data}
     tooltipTitle=city
     pointSize=10
 />
-
-
