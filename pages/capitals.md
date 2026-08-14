@@ -122,7 +122,7 @@ Select two European capitals to compare their air pollutant concentrations.
     name=capital_b
     value=city
     title="Capital B"
-    defaultValue="London"
+    defaultValue="Paris"
 />
 
 </Grid>
@@ -231,7 +231,7 @@ order by sort_order, city
 
 Rank among all 45 European capitals.
 
-**#1 = highest measured concentration.**
+Rank 1 = highest measured concentration.
 
 ```sql comparison_rankings
 with rankings as (
