@@ -45,10 +45,17 @@ def load_all_cities():
             :ozone,
             :measurement_time
         )
+        ON CONFLICT ON CONSTRAINT uq_air_quality_city_time
+    DO NOTHING
     """)
 
     # 3. Verbindung zu PostgreSQL öffnen
     with engine.begin() as connection:
+
+         # Alten Snapshot löschen
+        connection.execute(
+            text("DELETE FROM raw.air_quality_measurements")
+        )
 
         # 4. Alle 45 Städte nacheinander durchgehen
         for city_entry in cities:
